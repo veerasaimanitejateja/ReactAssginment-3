@@ -1,0 +1,17 @@
+{
+  "name": "about_react_app",
+  "version": "1.0.0",
+  "description": "Beginner friendly React examples",
+  "scripts": {
+    "start": "parcel index.html"
+  },
+  "author": "Durga Sriya Tatavolu",
+  "license": "ISC",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
